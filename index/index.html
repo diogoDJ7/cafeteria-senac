@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scarle=0,1">
+    <title>teste</title>   <link rel="stylesheet" href=
+"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div id="logo">
+                <img src="logo.png">
+            </div>
+            <section class="secnav">
+                <nav>
+                    <a href="#">Inicio</a>
+                    <a href="#">Sobre</a>
+                    <a href="#">contatos</a>
+                </nav>
+            </section>
+        </div>
+        <div class="content">
+            <div class="text">
+                <h1>Coffee<br>
+                <span>Creative</span><br>
+                Coffee
+                </h1>
+                <button id="contato">Contate-nos</button>
+                <button id="dowload">Download Menu  <i class="fa fa-download"></i></button>
+            </div>
+            <div id="pessoa-sentada">
+                <img src="pessoa-chao.png" >
+            </div>
+        </div>
+        <div class="sobre"> 
+            <div class="text2">
+                <h1>Sobre
+                <span>nós</span>
+                </h1>
+                <h3>
+                    Somos o ponto de encontro entre a cafeína e a criatividade. Aqui, o espresso sai forte e o Wi-Fi mais ainda. Criamos um espaço onde programadores, designers e criativos podem trabalhar, colaborar ou apenas pausar entre uma linha de código e outra. Mais que um café, somos um hub de ideias, bugs e boas conversas
+                </h3>
+            </div>
+            
+            <div id="pessoa-notbook">
+                <img src="pessoa-notebook.png">
+            </div>
+        </div>
+        <div class="produtos">
+            <div>
+                <h1>Cafés e Lanches</h1>
+                <div class="cafes-names">
+                    <button id="express">express</button>
+                    <button id="wmilk">w/milk</button>
+                    <button id="cold-cofees">cold-cofees</button>
+                    <button id="foods">foods</button>
+                </div>
+                <div class="cafes">
+                    <img id="c1" src="Frame 10.png">
+                    <img id="c2" src="Frame 11.png">
+                    <img id="c3" src="Frame 12.png">
+                </div>
+            </div>
+        </div>
+        <div class="commit">
+            <div class="text3">
+                <h1>Sugestões?<br>
+                <span>Commit!</span><br>
+                </h1><br>
+                <img src="Group 2372.png" >
+            </div>
+            <div class="caixasdetexto">
+                <div class="caixatxt">
+                    <div class="nome">
+                        <label>Nome</label><br>
+                        <input type="text" id="nome" name="nome">
+                    </div>
+                    <div class="email">
+                        <label>Email</label><br>
+                        <input type="text" id="email" name="email"> 
+                    </div>
+                </div>
+                <div class="menssagem">
+                    <label>Mensagem:</label><br> 
+                    <textarea id="mensagem" name="mensagem" rows="7" cols="90"></textarea><br>
+                    <button id="enviar">Enviar menssagem  <i class="fa fa-telegram"></i></button>
+                </div>
+            </div>
+        </div>    
+        <div class="contatos" >
+            <div class="nos">
+                <a href="#"><i class="fa fa-home"></i>  Home</a>
+                <a href="#"><i class="fa fa-user-circle-o"></i>  Sobre mim</a>
+                <a href="#"><i class="fa fa-phone"></i>  contatos</a>
+            </div>
+            <div class="plataformas">
+                <button id="facebook"><i class="fa fa-facebook-f"></i></button>
+                <button id="instagram"><i class="fa fa-instagram"></i></button>
+                <button id="twitter"><i class="fa fa-twitter"></i></button>
+                <button id="youtube"><i class="fa fa-youtube-play"></i></button>
+            </div>
+            <div class="termos">
+                <a href="#">Termos of service - privacy policy </a>
+            </div>
+        </div>
+    </header>
+</body>
+<style>
+    body {
+        background-color: #723D39F0;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        
+    }
+    
+    #logo {
+        width: 100%;
+        position: absolute;
+        
+    }
+    
+    #logo img {
+        max-width: 180px;
+        margin: 40px;
+        left: 2px;
+        margin-top: 70PX ;
+    }
+
+
+    .secnav {
+        display: flex;
+        justify-content: flex-end;
+        gap: 20px;
+        margin-right: 10px;
+        width: 100%;
+        
+    }
+    
+    nav a {
+        padding-left:20px;
+        color: #a8a8a8;
+        text-decoration: none;
+        gap: 30px;
+    }
+
+    nav a:hover {
+        color: #fff;
+    }
+        
+    .content{
+        display: flex;
+        align-items: center;
+    }
+
+    .content h1{
+        margin-top: 190px;
+        font-size: 80px;
+        color: #fff;
+        margin-left: 200px;
+    }
+
+    .content h1 span{
+        color: #B57600;
+    }
+
+    .content p{
+        color: #a8a8a8;
+        line-height: 1.5;
+    }
+
+    .text {
+        width: 50%;
+    }
+
+    #pessoa-sentada{
+        display: flex;
+        justify-content: flex-end;
+        width: 50%;
+        margin-top: 190px;
+        margin-right: 130px;
+    }
+    #pessoa-sentada img{
+        width: 500px;
+    }
+
+    #contato {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #B57600;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 200px;
+    }
+
+    #dowload {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #393E46;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 8px;
+    }
+
+    .sobre{
+        display: flex;
+        align-items: center;
+    }
+
+    .sobre h1{
+        margin-top: 130px;
+        font-size: 60px;
+        color: #fff;
+        margin-left: 200px;
+    }
+   
+    .text2 {
+        width: 50%;
+    }
+
+    .sobre h1 span{
+        color: #B57600;
+    }
+
+    .sobre h3{
+        font-size: 18px;
+        color: #fff;
+        margin-left: 200px;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    #pessoa-notbook{
+        display: flex;
+        justify-content: flex-end;
+        width: 50%;
+        margin-top: 120px;
+        margin-right: 80px;
+    }
+    #pessoa-notbook img{
+        width: 700px;
+    }
+
+    .produtos{
+        margin-top: 240px;
+    }
+
+    .produtos h1{
+        margin-top: 130px;
+        font-size: 60px;
+        color: #fff;
+        margin-left: 200px;
+    }
+    
+    #express {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #B57600;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 200px;
+    }
+
+    #wmilk {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #393E46;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 8px;
+    }
+
+    #cold-cofees {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #393E46;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 8px;
+    }
+
+    #foods {
+        border: none;
+        outline: none;
+        width: 180px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #393E46;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 8px;
+    }
+
+
+    .cafes{
+        display: flex;
+        align-items: center;
+        
+    }
+    
+    #c1{
+        border-radius: 30px;
+        width: 400px;
+        height: 300px;
+        margin-left: 200px;
+        margin-top: 30px;
+    }
+    #c2,#c3{
+        border-radius: 30px;
+        width: 400px;
+        height: 300px;
+        margin-left: 70px;
+        margin-top: 30px;
+    }
+
+    .commit{
+        display: flex;
+        align-items: center;
+        margin-top: 200px;
+        width: 100%;
+    }
+
+    .text3 h1{
+        margin-top: 130px;
+        font-size: 60px;
+        color: #fff;
+        margin-left: 200px;
+    }
+    .text3 h1 span{
+        color: #B57600;
+    }
+   
+    .text3 img {
+        margin-left: 300px;
+    }
+    .text3{
+        width: 50%;
+    }
+
+    .caixasdetexto {
+        width: 50%;
+    }
+    
+
+    .caixatxt {
+        display: flex;
+        align-items: center;
+        margin-left: 60px;
+    }
+    .caixatxt .nome,.email{
+        align-self: auto;
+        margin-left: 10px
+    }
+    
+    .caixatxt input{
+        background-color: #393e468e;
+    }
+
+    .menssagem{
+        margin-top: 90px;
+        margin-left: 70px;
+    }
+
+    .menssagem textarea{
+        background-color: #393e468e;
+    }
+
+    #enviar {
+        border: none;
+        outline: none;
+        width: 210px;
+        height: 48px;
+        border-radius: 30px;
+        background-color: #B57600;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .nos {
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+        width: 100%;
+    }
+
+    .nos a {
+        color: #fff;
+        margin-left: 40px ;
+    }
+
+    .plataformas{
+        display: flex;
+        justify-content: center;
+        margin-top: 80px;
+        width: 100%;
+    }
+
+    .plataformas button{
+        border: none;
+        outline: none;
+        width: 30px;
+        height: 30px;
+        border-radius: 30px;
+        background-color: #393E46;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+
+    .termos {
+        display: flex;
+        justify-content: flex-end;
+        gap: 20px;
+        margin-right: 10px;
+        width: 100%;
+        
+    }
+
+        .termos a {
+        padding-left:20px;
+        color: #a8a8a8;
+        text-decoration: none;
+        gap: 30px;
+    }
+
+    
+</style>
+
+</html>
